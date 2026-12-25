@@ -1,0 +1,3 @@
+<syscheck>
+  <directories realtime="yes">/opt/wazuh-lab</directories>
+</syscheck>

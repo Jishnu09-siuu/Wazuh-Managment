@@ -1,0 +1,7 @@
+{
+  "target": "Wazuh 5.x",
+  "server": {"name":"SOC-01","ip":"192.168.56.10","os":"Ubuntu Server 24.04 LTS","vcpu":4,"ramGB":8,"diskGB":120},
+  "agents":[{"name":"WIN-01","ip":"192.168.56.20","os":"Windows 11"},{"name":"LINUX-01","ip":"192.168.56.30","os":"Ubuntu Linux"}],
+  "access":[{"from":"agents","to":"SOC-01","tcp":1517},{"from":"admin","to":"SOC-01","tcp":443}],
+  "response":"review only"
+}

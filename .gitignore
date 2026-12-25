@@ -1,0 +1,7 @@
+.DS_Store
+private/
+*.pem
+*.key
+.env*
+*.log
+soc-report*.json
